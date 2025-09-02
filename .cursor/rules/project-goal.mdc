@@ -1,0 +1,8 @@
+---
+description: Use this rule for all files
+globs: *.*
+alwaysApply: true
+---
+
+We are building a PWA application for tracking public shares of companies 
+When you write code, be 100% sure that you will not break anything that exists
